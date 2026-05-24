@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Savor the taste of pure dairy with MilkyWay Farms. Premium A2 organic milk, creamy paneer, and cultured ghee delivered straight from our green pastures to your glass in 12 hours.">
+    <title>MilkyWay Farms | Premium Organic Dairy & Fresh Milk Delivery</title>
+    <!-- Google Fonts: DM Serif Display + Inter (Vajra Farms inspired) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="main-header">
+        <div class="header-container">
+            <a href="#" class="logo" id="logo-link">
+                <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M9 2h6v3l2 4v11a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V9l2-4V2z"/>
+                    <line x1="9" y1="12" x2="15" y2="12"/>
+                </svg>
+                <span class="logo-text">Milky<span>Way</span> <small>Farms</small></span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#about" class="nav-link">Our Story</a>
+                <a href="#journey" class="nav-link">Grass to Glass</a>
+                <a href="#products" class="nav-link">Fresh Products</a>
+                <a href="#planner" class="nav-link">Subscription Planner</a>
+                <a href="#premium" class="nav-link nav-link-premium">✨ Premium</a>
+                <a href="#herd" class="nav-link">Meet the Herd</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="cart-toggle-btn" id="cart-toggle" aria-label="Open Cart">
+                    <svg class="cart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="9" cy="21" r="1"/>
+                        <circle cx="20" cy="21" r="1"/>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                    </svg>
+                    <span class="cart-badge" id="cart-count">0</span>
+                </button>
+                <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Navigation -->
+    <div class="mobile-nav-overlay" id="mobile-overlay">
+        <div class="mobile-nav-container">
+            <button class="close-mobile-nav" id="close-mobile-menu">&times;</button>
+            <nav class="mobile-nav-links">
+                <a href="#about" class="mobile-nav-link">Our Story</a>
+                <a href="#journey" class="mobile-nav-link">Grass to Glass</a>
+                <a href="#products" class="mobile-nav-link">Fresh Products</a>
+                <a href="#planner" class="mobile-nav-link">Subscription Planner</a>
+                <a href="#premium" class="mobile-nav-link mobile-nav-link-premium">✨ Premium</a>
+                <a href="#herd" class="mobile-nav-link">Meet the Herd</a>
+            </nav>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-bg-overlay"></div>
+            <div class="hero-container">
+                <div class="hero-content">
+                    <span class="hero-badge">🥛 100% Raw & Organic A2 Dairy</span>
+                    <h1 class="hero-title">From Sweet Green Pastures, Straight to Your Glass</h1>
+                    <p class="hero-subtitle">Experience fresh, hormone-free milk and cultured dairy produced by our happy pasture-raised cows. Milk harvested at dawn, delivered cold in glass bottles to your doorstep by sunrise.</p>
+                    <div class="hero-buttons">
+                        <a href="#planner" class="btn btn-primary">Plan Your Delivery</a>
+                        <a href="#products" class="btn btn-secondary">Shop Single Items</a>
+                    </div>
+                    <div class="hero-features">
+                        <div class="feature-badge">
+                            <span class="badge-icon">🌿</span>
+                            <span class="badge-lbl">100% Grass Fed</span>
+                        </div>
+                        <div class="feature-badge">
+                            <span class="badge-icon">✨</span>
+                            <span class="badge-lbl">Zero Preservatives</span>
+                        </div>
+                        <div class="feature-badge">
+                            <span class="badge-icon">🍼</span>
+                            <span class="badge-lbl">Eco-friendly Glass</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Philosophy / About Section -->
+        <section id="about" class="about-section">
+            <div class="section-container">
+                <div class="about-grid">
+                    <div class="about-img-container">
+                        <div class="about-accent-box"></div>
+                        <div class="about-decorative-badge">Est. 2012</div>
+                        <div class="about-circle-deco"></div>
+                        <svg class="about-svg" viewBox="0 0 200 200">
+                            <defs>
+                                <clipPath id="blob-clip">
+                                    <path d="M44.7,-64.1C57.4,-57.4,66.8,-43.8,72.4,-28.9C78,-13.9,79.8,2.3,76.5,17.4C73.2,32.5,64.7,46.3,52.8,56.7C40.8,67.1,25.3,74.1,8.7,72.9C-7.9,71.7,-25.6,62.3,-38.7,51.1C-51.8,39.9,-60.2,26.9,-64.8,11.8C-69.4,-3.2,-70.1,-20.3,-63.9,-34.5C-57.8,-48.7,-44.8,-60.1,-30.7,-66.1C-16.7,-72.1,-1.7,-72.8,13.4,-70.7C28.5,-68.7,44.7,-64.1,44.7,-64.1Z" transform="translate(100 100)" />
+                                </clipPath>
+                            </defs>
+                            <!-- Elegant abstract dairy art vector -->
+                            <rect width="100%" height="100%" fill="var(--color-sage-light)"/>
+                            <circle cx="100" cy="95" r="45" fill="var(--color-cream-dark)"/>
+                            <path d="M70,140 C80,105 120,105 130,140 Z" fill="var(--color-sage)"/>
+                            <circle cx="90" cy="85" r="5" fill="var(--color-text-dark)"/>
+                            <circle cx="110" cy="85" r="5" fill="var(--color-text-dark)"/>
+                            <path d="M95,95 Q100,100 105,95" stroke="var(--color-text-dark)" stroke-width="2" fill="none"/>
+                            <path d="M125,55 Q130,45 145,50" stroke="var(--color-gold)" stroke-width="3" fill="none"/>
+                            <circle cx="145" cy="50" r="3" fill="var(--color-gold)"/>
+                        </svg>
+                    </div>
+                    <div class="about-content">
+                        <span class="section-badge">Our Philosophy</span>
+                        <h2 class="section-title">Wholesome Living Starts with Happy Cows</h2>
+                        <p class="section-lead">At MilkyWay Farms, we believe that high-quality, delicious dairy is the natural byproduct of premium care, open green pasturelands, and sustainable biological farming methods.</p>
+                        <p>Our cows graze freely on organic pastures cultivated without chemical fertilizers or synthetic pesticides. We practice low-stress dairy farming, meaning our cows are milked on their own terms, enjoy soothing music in clean barns, and receive dedicated care from our veterinary team. The result? Pure, creamy milk teeming with vitamins, healthy minerals, and rich A2 proteins.</p>
+                        <div class="about-stats">
+                            <div class="stat-item">
+                                <div class="stat-num">240+</div>
+                                <div class="stat-lbl">Acres of Pasture</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-num">100%</div>
+                                <div class="stat-lbl">Hormone Free</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-num">0%</div>
+                                <div class="stat-lbl">Carbon Packaging</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Grass to Glass Timeline -->
+        <section id="journey" class="journey-section">
+            <div class="section-container">
+                <div class="text-center max-w-xl">
+                    <span class="section-badge">Direct & Raw</span>
+                    <h2 class="section-title">The Grass to Glass Journey</h2>
+                    <p class="section-lead">We maintain total control of the production chain to deliver farm-fresh milk directly to your porch, completely bypassing middlemen processing warehouses.</p>
+                </div>
+                
+                <div class="timeline-container">
+                    <div class="timeline-line"></div>
+                    
+                    <div class="timeline-item" data-step="1">
+                        <div class="timeline-number">1</div>
+                        <div class="timeline-content">
+                            <h3>Pasture Grazing (5:00 AM)</h3>
+                            <p>Our cows awaken and enjoy fresh morning grass dew on certified organic meadows. The high-chlorophyll diet gives our milk a naturally rich, buttery yellow undertone.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item" data-step="2">
+                        <div class="timeline-number">2</div>
+                        <div class="timeline-content">
+                            <h3>Hormone-Free Milking (6:30 AM)</h3>
+                            <p>Cows enter our high-tech milking parlors where gentle suction and warm sanitization secure maximum purity. All milk is immediately cooled to 4°C to preserve enzymatic structures.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item" data-step="3">
+                        <div class="timeline-number">3</div>
+                        <div class="timeline-content">
+                            <h3>Cold Pasteurization (8:00 AM)</h3>
+                            <p>We pasteurize milk at the lowest legal heat threshold (HTST) to safeguard healthy prebiotic elements while completely eliminating hazardous ambient bacteria.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item" data-step="4">
+                        <div class="timeline-number">4</div>
+                        <div class="timeline-content">
+                            <h3>Eco-Glass Bottling (9:30 AM)</h3>
+                            <p>Milk is vacuum-sealed inside sterilized, reusable glass bottles. Glass preserves the cold temperature and prevents off-flavors caused by standard plastic cartons.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item" data-step="5">
+                        <div class="timeline-number">5</div>
+                        <div class="timeline-content">
+                            <h3>Doorstep Cold-Chain Delivery (Sunrise)</h3>
+                            <p>Our insulated electric trucks dispatch immediately, placing crisp, cool glass bottles directly into your doorstep dairy box by 6:00 AM the following morning.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Catalog -->
+        <section id="products" class="products-section">
+            <div class="section-container">
+                <div class="text-center max-w-xl">
+                    <span class="section-badge">Fresh Offerings</span>
+                    <h2 class="section-title">Farm Fresh Dairy Essentials</h2>
+                    <p class="section-lead">Pre-order individual units or explore seasonal specialties straight from our artisanal creamery kitchen.</p>
+                </div>
+
+                <div class="products-grid">
+                    <!-- Product 1: A2 Cow Milk -->
+                    <div class="product-card" data-product-id="milk-a2" data-name="Organic A2 Cow Milk" data-price="360" data-unit="Glass Bottle (1 Liter)" data-img="milk">
+                        <div class="product-badge">Best Seller</div>
+                        <div class="product-img-wrapper">
+                            <div class="milk-bottle-graphic">
+                                <div class="fluid-milk"></div>
+                                <span class="bottle-label">A2 Milk</span>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-cat">Pure Milk</span>
+                            <h3 class="product-title">Organic A2 Cow Milk</h3>
+                            <p class="product-desc">Rich in A2 beta-casein proteins, making it exceptionally gentle on digestion. Creamy texture and natural sweet finish.</p>
+                            <div class="product-meta">
+                                <span class="product-price">₹360 <span class="product-unit">/ 1L bottle</span></span>
+                                <button class="btn btn-sm btn-outline add-to-cart-btn">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 2: Creamy Buffalo Milk -->
+                    <div class="product-card" data-product-id="milk-buf" data-name="Creamy Buffalo Milk" data-price="420" data-unit="Glass Bottle (1 Liter)" data-img="buffalo">
+                        <div class="product-badge">Extra Rich</div>
+                        <div class="product-img-wrapper">
+                            <div class="milk-bottle-graphic buffalo-variant">
+                                <div class="fluid-milk buf-milk"></div>
+                                <span class="bottle-label">Buffalo</span>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-cat">Pure Milk</span>
+                            <h3 class="product-title">Creamy Buffalo Milk</h3>
+                            <p class="product-desc">Highly nutrient-dense milk with double the butterfat content. Perfect for crafting rich home yogurts, cheeses, and coffees.</p>
+                            <div class="product-meta">
+                                <span class="product-price">₹420 <span class="product-unit">/ 1L bottle</span></span>
+                                <button class="btn btn-sm btn-outline add-to-cart-btn">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 3: Fresh Artisanal Paneer -->
+                    <div class="product-card" data-product-id="paneer" data-name="Artisanal Farm Paneer" data-price="560" data-unit="Vacuum Sealed (400g)" data-img="paneer">
+                        <div class="product-img-wrapper">
+                            <div class="paneer-graphic">
+                                <div class="paneer-block"></div>
+                                <span class="organic-leaf">🍃</span>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-cat">Fresh Cheese</span>
+                            <h3 class="product-title">Artisanal Farm Paneer</h3>
+                            <p class="product-desc">Hand-pressed, moisture-rich cottage cheese block. Soft, springy texture that grills perfectly without crumbling.</p>
+                            <div class="product-meta">
+                                <span class="product-price">₹560 <span class="product-unit">/ 400g block</span></span>
+                                <button class="btn btn-sm btn-outline add-to-cart-btn">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 4: Golden Cultured Ghee -->
+                    <div class="product-card" data-product-id="ghee" data-name="Cultured Organic Ghee" data-price="1160" data-unit="Glass Jar (250ml)" data-img="ghee">
+                        <div class="product-badge">Superfood</div>
+                        <div class="product-img-wrapper">
+                            <div class="ghee-jar-graphic">
+                                <div class="ghee-level"></div>
+                                <span class="ghee-label">Pure Ghee</span>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-cat">Clarified Butter</span>
+                            <h3 class="product-title">Cultured Organic Ghee</h3>
+                            <p class="product-desc">Slow-simmered over open flame, yielding a beautiful granular texture and deep caramelized aroma. Smoke point: 250°C.</p>
+                            <div class="product-meta">
+                                <span class="product-price">₹1160 <span class="product-unit">/ 250ml jar</span></span>
+                                <button class="btn btn-sm btn-outline add-to-cart-btn">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Subscription Planner Section -->
+        <section id="planner" class="planner-section">
+            <div class="section-container">
+                <div class="planner-grid">
+                    <div class="planner-info">
+                        <span class="section-badge">Tailored Delivery</span>
+                        <h2 class="section-title">Schedule Your Dairy Subscription</h2>
+                        <p class="section-lead">Tired of empty milk cartons? Plan a recurring delivery schedule that fits your household consumption perfectly. Zero commitments, pause or cancel anytime.</p>
+                        
+                        <div class="planner-benefits">
+                            <div class="benefit-row">
+                                <span class="benefit-icon">✔</span>
+                                <div>
+                                    <h4>Free Glass Delivery</h4>
+                                    <p>Subscribers pay no standard shipping (₹50) or fuel fees.</p>
+                                </div>
+                            </div>
+                            <div class="benefit-row">
+                                <span class="benefit-icon">✔</span>
+                                <div>
+                                    <h4>Pause Anytime</h4>
+                                    <p>Going on vacation? Pause or modify via our simple online portal in seconds.</p>
+                                </div>
+                            </div>
+                            <div class="benefit-row">
+                                <span class="benefit-icon">✔</span>
+                                <div>
+                                    <h4>Clean Glass Credits</h4>
+                                    <p>Return clean empty glass bottles to get ₹8 credit back per bottle on your monthly invoice.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="planner-card-wrapper">
+                        <div class="planner-card">
+                            <h3>Subscription Builder</h3>
+                            <form id="subscription-form">
+                                <!-- Milk Type Selection -->
+                                <div class="form-group">
+                                    <label class="form-label">1. Choose Milk Type</label>
+                                    <div class="milk-selector-group">
+                                        <div class="milk-select-card active" data-type="cow" data-price="360">
+                                            <div class="milk-select-header">
+                                                <span>A2 Cow Milk</span>
+                                                <strong>₹360/L</strong>
+                                            </div>
+                                            <span class="milk-select-desc">Grass-fed, lighter A2 cream</span>
+                                        </div>
+                                        <div class="milk-select-card" data-type="buffalo" data-price="420">
+                                            <div class="milk-select-header">
+                                                <span>Buffalo Milk</span>
+                                                <strong>₹420/L</strong>
+                                            </div>
+                                            <span class="milk-select-desc">Thick, rich, organic butterfat</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Quantity Slider -->
+                                <div class="form-group">
+                                    <div class="slider-header">
+                                        <label class="form-label">2. Quantity Per Delivery</label>
+                                        <span class="slider-value" id="qty-val">2 Liters</span>
+                                    </div>
+                                    <input type="range" class="qty-slider" id="qty-slider" min="1" max="5" value="2">
+                                </div>
+
+                                <!-- Delivery Schedule Buttons -->
+                                <div class="form-group">
+                                    <label class="form-label">3. Delivery Schedule</label>
+                                    <div class="freq-selector">
+                                        <button type="button" class="freq-btn active" data-freq="daily" data-multiplier="7">Daily</button>
+                                        <button type="button" class="freq-btn" data-freq="alternate" data-multiplier="3.5">Alternate Days</button>
+                                        <button type="button" class="freq-btn" data-freq="weekend" data-multiplier="2">Weekends Only</button>
+                                    </div>
+                                </div>
+
+                                <div class="cost-summary">
+                                    <div class="summary-line">
+                                        <span>Cost Per Delivery</span>
+                                        <span class="summary-val" id="single-cost">₹720.00</span>
+                                    </div>
+                                    <div class="summary-line highlight">
+                                        <span>Estimated Weekly Total</span>
+                                        <span class="summary-val" id="weekly-total">₹5040.00</span>
+                                    </div>
+                                </div>
+
+                                <button type="button" class="btn btn-primary btn-block" id="add-subscription-btn">
+                                    Subscribe & Add to Delivery
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Meet the Herd Section -->
+        <section id="herd" class="herd-section">
+            <div class="section-container">
+                <div class="text-center max-w-xl">
+                    <span class="section-badge">Happy Cows</span>
+                    <h2 class="section-title">Meet Our Happy Herd</h2>
+                    <p class="section-lead">We maintain full biological transparency. Tap any cow to view their pasture home, milk record, and unique personality traits!</p>
+                </div>
+
+                <div class="herd-showcase">
+                    <!-- Showcase Cow Profiles Grid (Left Side) -->
+                    <div class="cow-grid">
+                        <button class="cow-selector-card active" data-cow="daisy">
+                            <span class="cow-emoji">🐮</span>
+                            <div class="cow-selector-info">
+                                <h4>Daisy</h4>
+                                <p>Herd Leader • 5 Years Old</p>
+                            </div>
+                        </button>
+
+                        <button class="cow-selector-card" data-cow="bella">
+                            <span class="cow-emoji">🐄</span>
+                            <div class="cow-selector-info">
+                                <h4>Bella</h4>
+                                <p>Pasture Socialite • 3 Years Old</p>
+                            </div>
+                        </button>
+
+                        <button class="cow-selector-card" data-cow="luna">
+                            <span class="cow-emoji">🥛</span>
+                            <div class="cow-selector-info">
+                                <h4>Luna</h4>
+                                <p>Dreamy Wanderer • 4 Years Old</p>
+                            </div>
+                        </button>
+                    </div>
+
+                    <!-- Highlighted Display Panel (Right Side) -->
+                    <div class="cow-display-panel" id="cow-panel">
+                        <div class="cow-panel-backdrop"></div>
+                        <div class="cow-panel-content">
+                            <div class="cow-header">
+                                <div class="cow-avatar">🌻</div>
+                                <div>
+                                    <h3 class="cow-name" id="display-cow-name">Daisy</h3>
+                                    <span class="cow-tag" id="display-cow-role">Herd Leader</span>
+                                </div>
+                            </div>
+                            <p class="cow-bio" id="display-cow-bio">Daisy is the oldest A2 milk cow on MilkyWay Farms. She is extremely relaxed, guides the younger heifers to fresh sweet-grass fields, and absolutely loves forehead scratches after afternoon milk sessions.</p>
+                            
+                            <div class="cow-stats-grid">
+                                <div class="cow-stat-card">
+                                    <span class="cow-stat-lbl">Daily Yield</span>
+                                    <span class="cow-stat-val" id="display-cow-yield">28 Liters</span>
+                                </div>
+                                <div class="cow-stat-card">
+                                    <span class="cow-stat-lbl">Favorite Treat</span>
+                                    <span class="cow-stat-val" id="display-cow-treat">Sweet Clover</span>
+                                </div>
+                                <div class="cow-stat-card">
+                                    <span class="cow-stat-lbl">Happiness Index</span>
+                                    <span class="cow-stat-val" id="display-cow-happiness">100% Guaranteed</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Slide-in Shopping Cart Drawer -->
+    <div class="cart-drawer-overlay" id="cart-drawer">
+        <div class="cart-drawer-container">
+            <div class="cart-drawer-header">
+                <h3>Your Dairy Box</h3>
+                <button class="close-cart-btn" id="close-cart" aria-label="Close Cart">&times;</button>
+            </div>
+
+            <!-- Empty Cart State -->
+            <div class="cart-empty-state" id="cart-empty">
+                <span class="empty-icon">🥛</span>
+                <h4>Your Dairy Box is Empty</h4>
+                <p>Add fresh milk, rich cheeses, or build a personalized subscription plan to fill your morning delivery box.</p>
+                <a href="#products" class="btn btn-primary" id="start-shopping-btn">Explore Products</a>
+            </div>
+
+            <!-- Cart Content -->
+            <div class="cart-content-container hidden" id="cart-contents">
+                <div class="cart-items-list" id="cart-items">
+                    <!-- Items populated dynamically by JS -->
+                </div>
+
+                <div class="cart-total-section">
+                    <div class="cart-total-row">
+                        <span>Delivery Charge</span>
+                        <span id="cart-delivery-val" class="free-text">FREE</span>
+                    </div>
+                    <div class="cart-total-row final-total">
+                        <span>Cart Total</span>
+                        <span id="cart-total-val">₹0.00</span>
+                    </div>
+                </div>
+
+                <!-- Checkout Form -->
+                <div class="checkout-form-wrapper">
+                    <h4>Delivery Details</h4>
+                    <form id="checkout-form">
+                        <div class="form-group">
+                            <input type="text" class="form-input" id="cust-name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" class="form-input" id="cust-address" placeholder="Delivery Address" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" class="form-input" id="cust-phone" placeholder="Phone Number" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label-small">Start Delivery Date</label>
+                            <input type="date" class="form-input" id="cust-date" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block" id="checkout-btn">
+                            Confirm Dawn Delivery
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div class="toast-container" id="toast">
+        <span class="toast-icon">✨</span>
+        <span class="toast-msg" id="toast-text">Item added to dairy box!</span>
+    </div>
+
+    <!-- Main Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-about">
+                <a href="#" class="logo">
+                    <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 2h6v3l2 4v11a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V9l2-4V2z"/>
+                        <line x1="9" y1="12" x2="15" y2="12"/>
+                    </svg>
+                    <span class="logo-text">Milky<span>Way</span> <small>Farms</small></span>
+                </a>
+                <p>Dedicated to ethical animal welfare, biological soil cultivation, and delivering the highest quality A2 organic dairy straight to families daily.</p>
+                <div class="organic-seal">
+                    <span>🛡 Certified Organic Dairy</span>
+                    <span>🌿 Pasture Alliance Certified</span>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Quick Navigation</h4>
+                <ul>
+                    <li><a href="#about">Our Story</a></li>
+                    <li><a href="#journey">Grass to Glass</a></li>
+                    <li><a href="#products">Fresh Products</a></li>
+                    <li><a href="#planner">Subscription Planner</a></li>
+                    <li><a href="#herd">Meet the Herd</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Farm Contact</h4>
+                <p>📍 77 Meadowsweet Road, Green Valley, OR 97008</p>
+                <p>📞 (503) 555-0199</p>
+                <p>✉ hello@milkywaydairyfarms.com</p>
+                <div class="delivery-time-badge">
+                    <span>⚡ Standard Porch Delivery: Daily between 4:00 AM - 6:00 AM</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 MilkyWay Farms. Crafted with pure milk love. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Client-Side JavaScript Application -->
+    <script src="app.js?v=3"></script></script>
+</body>
+</html>
